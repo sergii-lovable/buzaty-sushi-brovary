@@ -573,7 +573,7 @@ const menuItems: MenuItemType[] = [
   {
     id: 72,
     name: "Чіз рол з лососем",
-    description: "Лосось, крем-сир, огірок, тамаго, унагі соус, кунжут, сир Чедер, рис, норі",
+    description: "Лосось, крем-сир, огірок, унагі соус, кунжут, сир Чедер, рис, норі",
     price: 239,
     image: "/images/Чіз рол з лососем.png",
     category: "original"
@@ -581,7 +581,7 @@ const menuItems: MenuItemType[] = [
   {
     id: 73,
     name: "Чіз рол з креветкою",
-    description: "Креветка, крем-сир, огірок, тамаго, унагі соус, кунжут, сир Чедер, рис, норі",
+    description: "Креветка, крем-сир, огірок, унагі соус, кунжут, сир Чедер, рис, норі",
     price: 269,
     image: "/images/Чіз рол з креветкою.png",
     category: "original"
@@ -589,7 +589,7 @@ const menuItems: MenuItemType[] = [
   {
     id: 74,
     name: "Чіз рол з вугрем",
-    description: "Вугор, крем-сир, огірок, тамаго, унагі соус, кунжут, сир Чедер, рис, норі",
+    description: "Вугор, крем-сир, огірок, унагі соус, кунжут, сир Чедер, рис, норі",
     price: 279,
     image: "/images/Чіз рол з вугрем.jpg",
     category: "original"
