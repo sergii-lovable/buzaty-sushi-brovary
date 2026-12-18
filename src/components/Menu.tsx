@@ -462,7 +462,7 @@ const menuItems: MenuItemType[] = [
     name: "Макі лосось хіяші",
     description: "Лосось, чука, горіховий соус, кунжут, рис, норі",
     price: 159,
-    image: "/images/Макі лосось хіяші.png",
+    image: "/images/Макі лосось хіяші з горіховим соусом.jpeg",
     category: "futo-maki"
   },
   {
