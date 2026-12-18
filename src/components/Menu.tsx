@@ -414,7 +414,7 @@ const menuItems: MenuItemType[] = [
     name: "Хіяші макі",
     description: "Суміш водоростей, горіховий соус, рис, норі",
     price: 109,
-    image: "/images/Макі хіяші1.jpg",
+    image: "/images/Макі хіяші з горіховим соусом.jpeg",
     category: "futo-maki"
   },
   {
